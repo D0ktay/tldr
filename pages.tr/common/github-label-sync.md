@@ -9,7 +9,7 @@
 
 - Belirli bir etiketlenen JSON dosyası kullanarak etiketleri senkronize et:
 
-`github-label-sync --access-token {{token}} --labels {{url|örnek/json_dosyası}} {{depo_ismi}}`
+`github-label-sync --access-token {{token}} --labels {{url|yol/json_dosyası}} {{depo_ismi}}`
 
 - Programı etiketleri gerçekten senkronize etmeden çalıştır:
 

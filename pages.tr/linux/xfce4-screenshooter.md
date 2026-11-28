@@ -13,7 +13,7 @@
 
 - Tüm ekranın ekran görüntüsünü al ve görüntüyü belirtilen dizine kaydet:
 
-`xfce4-screenshooter {{[-f|--fullscreen]}} {{[-s|--save]}} {{örnek/dizin}}`
+`xfce4-screenshooter {{[-f|--fullscreen]}} {{[-s|--save]}} {{yol/dizin}}`
 
 - Ekran görüntüsünü çekmeden önce belli bir süre bekle:
 

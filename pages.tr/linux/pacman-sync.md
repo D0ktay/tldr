@@ -25,7 +25,7 @@
 
 - Bir paket güncellemesi sırasında çakışan dosyaların üstüne yaz:
 
-`sudo pacman --sync --refresh --sysupgrade --overwrite {{örnek_dosya}}`
+`sudo pacman --sync --refresh --sysupgrade --overwrite {{yol/dosya}}`
 
 - Tüm paketleri senkronize et ve güncelle, ancak belli bir paketi yoksay:
 

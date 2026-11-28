@@ -9,7 +9,7 @@
 
 - Ağ sunucularını içeren bir listeyi `.php` eklentili yaygın yollar için tarayın:
 
-`dirsearch {{[-l|--url-list]}} {{örnek/url-listesi.txt}} {{[-e|--extensions]}} {{php}}`
+`dirsearch {{[-l|--url-list]}} {{yol/url-listesi.txt}} {{[-e|--extensions]}} {{php}}`
 
 - Bir ağ sunucusunu yaygın eklentiler içeren belirtilen yollar için tarayın:
 
@@ -25,4 +25,4 @@
 
 - Bir ağ sunucusunu tarayın ve sonuçları bir `.json` dosyasına kaydedin:
 
-`dirsearch {{[-u|--url]}} {{url}} {{[-e|--extensions]}} {{php}} --json-report {{örnek/rapor_dosyası.json}}`
+`dirsearch {{[-u|--url]}} {{url}} {{[-e|--extensions]}} {{php}} --json-report {{yol/rapor.json}}`

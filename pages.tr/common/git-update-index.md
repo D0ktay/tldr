@@ -5,4 +5,4 @@
 
 - Düzenlenmiş bir dosya değiştirilmemiş gibi davran (`git status` bunu değişmiş gibi göstermeyecek):
 
-`git update-index --skip-worktree {{örnek/düzenlenen_dosya}}`
+`git update-index --skip-worktree {{yol/düzenlenen_dosya}}`

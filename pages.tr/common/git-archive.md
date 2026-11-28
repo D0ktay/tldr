@@ -13,16 +13,16 @@
 
 - Yukarıda yazan madde ile aynı şeyi yap, ama zip arşivini belirtilen dosya olarak yaz:
 
-`git archive {{[-v|--verbose]}} {{[-o|--output]}} {{örnek/arşiv/dosyası.zip}} HEAD`
+`git archive {{[-v|--verbose]}} {{[-o|--output]}} {{yol/dosya.zip}} HEAD`
 
 - Belirtilmiş bir daldaki son commitlerin içeriğinden bir `.tar` arşivi oluştur:
 
-`git archive {{[-o|--output]}} {{örnek/arşiv/dosyası.tar}} {{dal_ismi}}`
+`git archive {{[-o|--output]}} {{yol/dosya.tar}} {{dal_ismi}}`
 
 - Belirtilmiş bir dizindeki içeriklerden `.tar` arşivi oluştur:
 
-`git archive {{[-o|--output]}} {{örnek/arşiv/dosyası.tar}} HEAD:{{örnek/dizin}}`
+`git archive {{[-o|--output]}} {{yol/dosya.tar}} HEAD:{{yol/dizin}}`
 
 - Bir takım dosyayı belirtilmiş bir dizinin içinde arşivlemek için başlarına yol ekle:
 
-`git archive {{[-o|--output]}} {{örnek/arşiv/dosyası.tar}} --prefix {{başlarına/yol/eklenecek/dosyalar}}/ HEAD`
+`git archive {{[-o|--output]}} {{yol/dosya.tar}} --prefix {{başlarına/yol/eklenecek/dosyalar}}/ HEAD`

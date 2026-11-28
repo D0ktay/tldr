@@ -9,7 +9,7 @@
 
 - Belirtilen yerel paketi derle ve indir:
 
-`go install {{örnek/konum/paket}}`
+`go install {{yol/paket}}`
 
 - Bir programın son sürümünü mevcut dizindeki `go.mod`'u yoksayarak indir:
 

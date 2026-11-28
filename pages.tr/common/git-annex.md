@@ -9,11 +9,11 @@
 
 - Bir dosya ekle:
 
-`git annex add {{örnek/dosya_veya_dizin}}`
+`git annex add {{yol/dosya_veya_dizin}}`
 
 - Bir dosya veya dizinin şu anki durumunu göster:
 
-`git annex status {{örnek/dosya_veya_dizin}}`
+`git annex status {{yol/dosya_veya_dizin}}`
 
 - Yerel bir depoyu, uzaktaki bir depo ile senkronize et:
 
@@ -21,7 +21,7 @@
 
 - Bir dosya veya dizin al:
 
-`git annex get {{örnek/dosya_veya_dizin}}`
+`git annex get {{yol/dosya_veya_dizin}}`
 
 - Yardım görüntüle:
 

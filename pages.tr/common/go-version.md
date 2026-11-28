@@ -9,4 +9,4 @@
 
 - Belirtilen çalıştırılabilir dosyanın yapımı için kullanılan Go sürümünü yazdır:
 
-`go version {{örnek/konum/çalıştırılabilir_dosya}}`
+`go version {{yol/çalıştırılabilir_dosya}}`

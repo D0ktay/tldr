@@ -9,7 +9,7 @@
 
 - Belirtilen dizinde yeni bir hata rapor dosyası oluştur:
 
-`git bugreport {{[-o|--output-directory]}} {{örnek/dizin}}`
+`git bugreport {{[-o|--output-directory]}} {{yol/dizin}}`
 
 - `strftime` formatında belirtilmiş bir dosya adı ekiyle yeni bir rapor dosyası oluştur:
 

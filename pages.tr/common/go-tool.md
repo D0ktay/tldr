@@ -10,7 +10,7 @@
 
 - Go bağ aracını çalıştır:
 
-`go tool link {{örnek/konum/main.o}}`
+`go tool link {{yol/main.o}}`
 
 - Çalıştırılacak komutu çalıştırmadan yazdır (`whereis`'e benzer):
 

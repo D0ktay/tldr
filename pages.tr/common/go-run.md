@@ -5,8 +5,8 @@
 
 - Bir Go dosyası çalıştır:
 
-`go run {{örnek/konum/dosya.go}}`
+`go run {{yol/dosya.go}}`
 
 - Ana bir Go paketi çalıştır:
 
-`go run {{örnek/konum/paket}}`
+`go run {{yol/paket}}`

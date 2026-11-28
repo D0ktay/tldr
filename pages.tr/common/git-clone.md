@@ -9,7 +9,7 @@
 
 - Varolan bir depoyu velirtilen dizine klonla:
 
-`git clone {{uzak_bağlantıdaki_depo}} {{örnek/dizin}}`
+`git clone {{uzak_bağlantıdaki_depo}} {{yol/dizin}}`
 
 - Varolan bir depo ve onun alt modüllerini klonla:
 
@@ -17,7 +17,7 @@
 
 - Yerel bir depoyu klonla:
 
-`git clone -l {{örnek/yerel/depo}}`
+`git clone -l {{yol/yerel_depo}}`
 
 - Sessizce klonla:
 

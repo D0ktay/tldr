@@ -13,7 +13,7 @@
 
 - Belirtilen bir komutu üstünde çalıştırmak adına çalışan dizini seç:
 
-`docker {{[exec|container exec]}} {{[-it|--interactive --tty]}} {{[-w|--workdir]}} {{örnek/dizin}} {{konteyner_ismi}} {{komut}}`
+`docker {{[exec|container exec]}} {{[-it|--interactive --tty]}} {{[-w|--workdir]}} {{yol/dizin}} {{konteyner_ismi}} {{komut}}`
 
 - Varolan konteyner üstünde arkaplanda çalışmak üzere bir komut çalıştır ancak `stdin`'i açık tut:
 

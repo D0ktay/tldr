@@ -10,7 +10,7 @@
 
 - Belirtilen yoldaki Go paketini kontrol et:
 
-`go vet {{örnek/dosya_veya_dizin}}`
+`go vet {{yol/dosya_veya_dizin}}`
 
 - Go vet ile çalıştırılabilecek erişilebilir kontrolleri sırala:
 

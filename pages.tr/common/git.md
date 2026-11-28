@@ -9,7 +9,7 @@
 
 - Bit Git alt komutunu belirtilen depoda çalıştır:
 
-`git -C {{örnek/depo}} {{alt_komut}}`
+`git -C {{yol/depo}} {{alt_komut}}`
 
 - Bir Git alt komutunu belirtilen biçimlendirmeye uygun olarak çalıştır:
 

@@ -10,7 +10,7 @@
 
 - Belirtilen Go paketini içe aktarım yolunda formatla (`$GOPATH/src`):
 
-`go fmt {{örnek/konum/paket}}`
+`go fmt {{yol/paket}}`
 
 - Paketi mevcut dizinde ve tüm öbür alt dizinlerde formatla (`...` ifadesine dikkat):
 

@@ -13,7 +13,7 @@
 
 - Bir değere ortam değişkeni ata:
 
-`go env -w {{GOBIN}}={{örnek/konum/dizin}}`
+`go env -w {{GOBIN}}={{yol/dizin}}`
 
 - Ortam değişkeninin değerini sıfırla:
 

@@ -6,7 +6,7 @@
 
 - Yerel bir yama dosyasındaki değişiklikleri uygula ve commit oluştur:
 
-`git am {{örnek/yama.patch}}`
+`git am {{yol/yama.patch}}`
 
 - Uzak bir yama dosyasındaki değişiklikleri uygula ve commit oluştur:
 
@@ -18,4 +18,4 @@
 
 - Yama dosyasının uygulanabilen kısmını uygula, uygulanamayan parçaları `.rej` dosyalarına kaydet:
 
-`git am --reject {{örnek/yama.patch}}`
+`git am --reject {{yol/yama.patch}}`

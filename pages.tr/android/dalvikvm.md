@@ -5,4 +5,4 @@
 
 - Bir Java programı başlar:
 
-`dalvikvm -classpath {{örnek/dosya.jar}} {{sınıf_ismi}}`
+`dalvikvm -classpath {{yol/dosya.jar}} {{sınıf_ismi}}`
